@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="OmniAgent.Knowledge/OmniAgent.Knowledge.csproj" Id="7cc64d7c-4111-4162-bffa-d4d40295f02f" />
+    <Project Path="src/OmniAgent.Contracts/OmniAgent.Shared.csproj" />
+    <Project Path="src/OmniAgent.Gateway/OmniAgent.Gateway.csproj" />
+    <Project Path="src/OmniAgent.Orchestrator/OmniAgent.Orchestrator.csproj" />
+    <Project Path="src/OmniAgent.RH/OmniAgent.RH.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="OmniAgent.Knowledge.Tests/OmniAgent.Knowledge.Tests.csproj" Id="4ce8e6e9-2504-42e3-a8ba-a46f7b181058" />
+  </Folder>
+</Solution>

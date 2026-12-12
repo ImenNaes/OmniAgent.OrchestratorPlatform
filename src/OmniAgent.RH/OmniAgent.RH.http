@@ -1,0 +1,6 @@
+@OmniAgent.RH_HostAddress = http://localhost:5003
+
+GET {{OmniAgent.RH_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
